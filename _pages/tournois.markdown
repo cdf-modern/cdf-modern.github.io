@@ -18,6 +18,7 @@ Si vous voulez organiser un tournoi qualificatif à la CdF Modern, vous trouvere
 | 12/03/2027 | Besançon (25) | [TCG Besançon](https://www.facebook.com/groups/986506592668678){:target="_blank"} | 32 | |
 | 09/04/2027 | Besançon (25) | [TCG Besançon](https://www.facebook.com/groups/986506592668678){:target="_blank"} | 32 | |
 | 04/06/2027 | Besançon (25) | [TCG Besançon](https://www.facebook.com/groups/986506592668678){:target="_blank"} | 32 | |
+| 04/11/2026 | Cherbourg en Cotentin (50) | [https://discord.gg/RNmVJg3938](Magic Cherbourg) |
 |  |  | |  |  |
 
 
