@@ -44,12 +44,16 @@ Si vous aussi vous voulez vous qualifier, retrouvez tous les details [sur cette 
 | NEVEU REMY | 06/09/26 | Qualifier CDF - Joutes & Jeux | Esper Blink |
 | LE COURIC MAXIME | 27/09/26 | Urza's Series | [Tron](https://mtgtop8.com/event?e=91396&f=MO) |
 | GASTALDO LAURENT | 04/10/26 | Qualifier CDF - Joutes & Jeux | Zoo |
+| VERMOT ALIX | 09/10/26 | TCG Besançon | [Broodscale](https://moxfield.com/decks/YBtJsB7PqECJqUEdltdgfA) |
 | LEGAY DORIAN | 14/10/26 | Qualifier CDF - CartaPapa | [Mono B Coffers](https://www.mtgtop8.com/event?e=92447&f=MO) |
 | BRIAND QUENTIN | 18/10/26 | Qualifier CDF - Pick a Pack | [BG Necro](https://www.mtgtop8.com/event?e=92635&d=903669&f=MO) |
 | BREDZINSKI THIBAULT | 14/10/26 | Qualifier CDF - Apothicarte |  |
 | THIL ARTHUR | 06/11/26 | Qualifier CDF - La Guilde du Jeu | |
 | MARILLER TIMOTHE | 08/11/26 | Qualifier CDF - TableRaz / Magic à Brac | 5C Creativity  |
-|	GAUTHIER	Fabien		 | 22/11/2026 | Qualifier CdF - Joute et jeux Grenoble |	UW chant |
+|	GAUTHIER	FABIEN		 | 22/11/2026 | Qualifier CdF - Joute et jeux Grenoble |	UW chant |
+| JORIS TOME | 04/12/26 | TCG Besançon | Esper Blink |
+| LEBRUN TIMOTHEE | 04/12/26 | Qualifier Cdf - Le jeu Facetieux | |
+| ENZO MARTOS | 05/12/26 | Qualifier CDF - Role Games | Amulet Titan |
 | - | - | - | - | | |
  |
  |
