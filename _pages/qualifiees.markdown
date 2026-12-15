@@ -33,7 +33,7 @@ Si vous aussi vous voulez vous qualifier, retrouvez tous les details [sur cette 
 | LECOFFRE ETIENNE | 05/07/26 | Perf26 - Destination Qualifier CDF DC | Izzet Affinity |
 | DRUCKE THOMAS | 05/07/26 | Perf26 - Destination Qualifier CDF DC | MonoG Broodscale |
 | BLONDIAUX TIMOTHEE | 05/07/26 | Perf26 - Destination Qualifier CDF DC | Boros Energy |
-| DOMINICI YOANN | 04/10/26 | Qualifier CDF - Joutes & Jeux |  |
+| DOMINICI YOANN | 05/08/26 | Qualifier CDF - Joutes & Jeux |  |
 | ADELINE CHARLIE | 11/07/26 | Qualifier CDF - Role Games | |
 | RIVET CHARLES | 11/07/26 | Perf26 - Rcq Majestik Games | |
 | COLLY EVAN | 11/07/26 | Perf26 - Rcq Artefacts | |
@@ -53,7 +53,7 @@ Si vous aussi vous voulez vous qualifier, retrouvez tous les details [sur cette 
 | THIL ARTHUR | 06/11/26 | Qualifier CDF - La Guilde du Jeu | |
 | MARILLER TIMOTHE | 08/11/26 | Qualifier CDF - TableRaz / Magic à Brac | 5C Creativity  |
 | SCHMID CHRIS | 20/11/26 | Qualifier CDF - Arcadia | Cutter Burn |
-|	GAUTHIER	FABIEN		 | 22/11/2026 | Qualifier CdF - Joute et jeux Grenoble |	UW chant |
+|	GAUTHIER	FABIEN		 | 22/11/26 | Qualifier CdF - Joute et jeux Grenoble |	UW chant |
 | CHEVALIER VICTOR | 28/11/26 | Qualifier CDF - La Caverne du Gobelin | Affinity |
 | DEMARETZ ENZO | 03/12/26 | Qualifier CDF - CartaPapa | [Infect](https://www.mtgtop8.com/event?e=94795&d=919437&f=MO) |
 | JORIS TOME | 04/12/26 | TCG Besançon | Esper Blink |
