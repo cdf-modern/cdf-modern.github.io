@@ -63,6 +63,8 @@ Si vous aussi vous voulez vous qualifier, retrouvez tous les details [sur cette 
 | SCHMID CHRIS | 20/11/26 | Qualifier CDF - Arcadia | Cutter Burn |
 |	GAUTHIER	FABIEN		 | 22/11/26 | Qualifier CdF - Joute et jeux Grenoble |	UW chant |
 | CHEVALIER VICTOR | 28/11/26 | Qualifier CDF - La Caverne du Gobelin | Affinity |
+| PASTOR DAVID | 29/11/26 | Qualifier CDF - Esport Nimes | [BR Agro](https://mtgtop8.com/event?e=94623&d=918124&f=MO) |
+| ORSUCCI MARIO | 29/11/26 | Qualifier CDF - Esport Nimes | [Broodscale](https://mtgtop8.com/event?e=94623&d=918125&f=MO) |
 | DEMARETZ ENZO | 03/12/26 | Qualifier CDF - CartaPapa | [Infect](https://www.mtgtop8.com/event?e=94795&d=919437&f=MO) |
 | JORIS TOME | 04/12/26 | TCG Besançon | Esper Blink |
 | LEBRUN TIMOTHEE | 04/12/26 | Qualifier Cdf - Le jeu Facetieux | |
