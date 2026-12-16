@@ -50,6 +50,14 @@ Si vous aussi vous voulez vous qualifier, retrouvez tous les details [sur cette 
 | LAMBERTY MARTIN | 17/10/26 | Qualifier CDF - La Caverne du Gobelin | Affinity |
 | BRIAND QUENTIN | 18/10/26 | Qualifier CDF - Pick a Pack | [BG Necro](https://www.mtgtop8.com/event?e=92635&d=903669&f=MO) |
 | PERROTEY THOMAS | 30/10/26 | Qualifier CDF - Arcadia | Eldrazi Tron |
+| THIZY JEREMY | 01/11/26 | Relic Fest 2026 - Main event Modern |  |
+| MANSO THOMAS | 01/11/26 | Relic Fest 2026 - Main event Modern |  |
+| NEBOT JORDI | 01/11/26 | Relic Fest 2026 - Main event Modern |  |
+| SULTOT ROMAIN | 01/11/26 | Relic Fest 2026 - Main event Modern |  |
+| BIDESE MARTINO | 01/11/26 | Relic Fest 2026 - Main event Modern |  |
+| DRILLARD NICOLAS | 01/11/26 | Relic Fest 2026 - Main event Modern |  |
+| SEVA BASTIEN | 01/11/26 | Relic Fest 2026 - Main event Modern |  |
+| TEZIER DAVID | 01/11/26 | Relic Fest 2026 - Main event Modern |  |
 | THIL ARTHUR | 06/11/26 | Qualifier CDF - La Guilde du Jeu | |
 | MARILLER TIMOTHE | 08/11/26 | Qualifier CDF - TableRaz / Magic à Brac | 5C Creativity  |
 | SCHMID CHRIS | 20/11/26 | Qualifier CDF - Arcadia | Cutter Burn |
