@@ -66,9 +66,9 @@ Si vous aussi vous voulez vous qualifier, retrouvez tous les details [sur cette 
 | PASTOR DAVID | 29/11/26 | Qualifier CDF - Esport Nimes | [BR Agro](https://mtgtop8.com/event?e=94623&d=918124&f=MO) |
 | ORSUCCI MARIO | 29/11/26 | Qualifier CDF - Esport Nimes | [Broodscale](https://mtgtop8.com/event?e=94623&d=918125&f=MO) |
 | DEMARETZ ENZO | 03/12/26 | Qualifier CDF - CartaPapa | [Infect](https://www.mtgtop8.com/event?e=94795&d=919437&f=MO) |
-| JORIS TOME | 04/12/26 | TCG Besançon | Esper Blink |
+| TOME JORIS | 04/12/26 | TCG Besançon | Esper Blink |
 | LEBRUN TIMOTHEE | 04/12/26 | Qualifier Cdf - Le jeu Facetieux | |
-| ENZO MARTOS | 05/12/26 | Qualifier CDF - Role Games | Amulet Titan |
+| MARTOS ENZO | 05/12/26 | Qualifier CDF - Role Games | Amulet Titan |
 | CALBO MATHIEU | 13/12/26 | Qualifier Cdf - Uzes | |
 | COURTOIS SERGIO | 13/12/26 | Qualifier CDF - Joutes & Jeux | [Affinity](https://moxfield.com/decks/sug9IUZQKES5r1FXAsDtBA) |
 | MATHIEU QUENTIN| 20/12/26 | Qualifier Cdf - Magic Corporation | [BR agro](https://moxfield.com/decks/OcikYAphD0qiAUk8Z0Azag) |
