@@ -70,6 +70,8 @@ Si vous aussi vous voulez vous qualifier, retrouvez tous les details [sur cette 
 | LEBRUN TIMOTHEE | 04/12/26 | Qualifier Cdf - Le jeu Facetieux | |
 | ENZO MARTOS | 05/12/26 | Qualifier CDF - Role Games | Amulet Titan |
 | CALBO MATHIEU | 13/12/26 | Qualifier Cdf - Uzes | |
+| COURTOIS SERGIO | 13/12/26 | Qualifier CDF - Joutes & Jeux | [Affinity](https://moxfield.com/decks/sug9IUZQKES5r1FXAsDtBA) |
+| MATHIEU QUENTIN| 20/12/26 | Qualifier Cdf - Magic Corporation | [BR agro](https://moxfield.com/decks/OcikYAphD0qiAUk8Z0Azag) |
 | - | - | - | - | | |
  |
  |
